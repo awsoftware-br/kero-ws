@@ -6,5 +6,8 @@
   "emailPrivacidade": "",
   "encarregado": "",
   "pequenoPorte": false,
-  "estadosAtendidos": ["Amazonas"]
+  "estadosAtendidos": ["Amazonas"],
+  "appUrl": "",
+  "playStoreUrl": "",
+  "appStoreUrl": ""
 }
